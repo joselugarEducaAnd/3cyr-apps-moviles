@@ -65,7 +65,7 @@
 
 <h2>Qué es un evento</h2>
 <p>Un <strong>evento</strong> es cualquier suceso que la app puede detectar. Los hay de
-varios tipos:</p>
+varios tipos, según quién los provoca. En la tabla tienes los cuatro: en la primera columna, el tipo; en la segunda, quién lo provoca, y en la tercera, ejemplos. La usarás en la tarea para clasificar eventos:</p>
 <table class="tabla-datos">
   <thead><tr><th>Tipo de evento</th><th>Quién lo provoca</th><th>Ejemplos</th></tr></thead>
   <tbody>
@@ -77,6 +77,7 @@ varios tipos:</p>
 </table>
 
 <h2>El modelo evento→respuesta</h2>
+<p>Toda app orientada a eventos funciona igual: ocurre un evento, se ejecutan los bloques preparados para ese evento y la app responde. El esquema lo resume; léelo de izquierda a derecha.</p>
 <svg viewBox="0 0 720 200" role="img" aria-label="Modelo evento-respuesta: el evento dispara el manejador y este produce la respuesta" style="max-width:720px;width:100%;height:auto;display:block;margin:0.8em auto;"><defs><marker id="fl" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#555"/></marker></defs><rect x="8" y="45" width="205" height="110" rx="12" fill="#fdf3dc" stroke="#d19a1e" stroke-width="3"/><text x="110" y="82" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="bold" fill="#7a5a0e">EVENTO</text><text x="110" y="106" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-size="12" fill="#444">algo ocurre</text><text x="110" y="126" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-size="12" fill="#444">(toque, sacudida…)</text><line x1="218" y1="100" x2="258" y2="100" stroke="#555" stroke-width="3" marker-end="url(#fl)"/><rect x="263" y="45" width="205" height="110" rx="12" fill="#e8eef7" stroke="#3f71b5" stroke-width="3"/><text x="365" y="82" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="bold" fill="#2f568a">MANEJADOR</text><text x="365" y="106" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-size="12" fill="#444">bloques que se</text><text x="365" y="126" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-size="12" fill="#444">ejecutan al ocurrir</text><line x1="473" y1="100" x2="513" y2="100" stroke="#555" stroke-width="3" marker-end="url(#fl)"/><rect x="518" y="45" width="194" height="110" rx="12" fill="#e7f2ec" stroke="#2e8b57" stroke-width="3"/><text x="615" y="90" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f6e43">RESPUESTA</text><text x="615" y="116" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-size="12" fill="#444">la app hace algo</text></svg>
 <p>Cada evento tiene asociado un <strong>manejador</strong>: el conjunto de bloques que se
 ejecutan <em>solo</em> cuando ese evento ocurre. En App Inventor los manejadores son los
@@ -84,6 +85,7 @@ bloques dorados <strong>«cuando … ejecutar»</strong>:</p>
 <figure><img src="../content/resources/ai_s2_vibra.png" alt="Bloque de App Inventor: cuando BotonVibra.Clic, llamar Sonido1.Vibrar con 500 milisegundos" style="max-width:322px;width:100%;height:auto;display:block;margin:0.6em auto;"></figure>
 <p>Léelo en voz alta: «<strong>cuando</strong> se toque BotonVibra, <strong>llama</strong> a
 Sonido1 para vibrar medio segundo». Un evento, una respuesta.</p>
+<p>Dentro del manejador hay un bloque morado, <strong>«llamar Sonido1.Vibrar»</strong>. Los bloques <strong>«llamar»</strong> piden a un componente que haga una de sus acciones: Sonido1 sabe vibrar; TextoAVoz, el componente que lee en voz alta, sabe hablar. Esas acciones de un componente se llaman <strong>métodos</strong>. El número enganchado al bloque (500) son los milisegundos que dura la vibración: medio segundo.</p>
 <p>Fíjate en la diferencia con un programa secuencial: aquí <strong>no hay un orden fijo</strong>.
 Si la persona usuaria no toca el botón, ese código no se ejecuta nunca; si lo toca diez veces,
 se ejecuta diez veces. El programa lo dirigen los eventos.</p>

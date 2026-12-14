@@ -62,13 +62,14 @@
 </div>
 
 <h2>Componentes de entrada y de salida</h2>
+<p>La tabla reúne los componentes que más vas a usar, en dos grupos: arriba, los de entrada, que recogen lo que hace la persona; abajo, los de salida, que dan la respuesta. En la segunda columna tienes su nombre en App Inventor, y en la tercera, qué aporta a la app.</p>
 <table class="tabla-datos">
   <thead><tr><th></th><th>Componente (App Inventor)</th><th>Qué aporta</th></tr></thead>
   <tbody>
     <tr><td rowspan="4"><strong>Entrada</strong></td><td><strong>CampoDeTexto</strong> <em>(TextBox)</em></td><td>Texto escrito por la persona usuaria</td></tr>
     <tr><td><strong>Botón</strong> <em>(Button)</em></td><td>El evento de usuario más común: el toque</td></tr>
     <tr><td><strong>Deslizador</strong> <em>(Slider)</em></td><td>Un valor dentro de un rango, arrastrando</td></tr>
-    <tr><td><strong>CasillaDeVerificación</strong> <em>(CheckBox)</em> / <strong>ListaDesplegable</strong> <em>(Spinner)</em></td><td>Elegir opciones</td></tr>
+    <tr><td><strong>CasillaDeVerificación</strong> <em>(CheckBox)</em> / <strong>Desplegable</strong> <em>(Spinner)</em></td><td>Elegir opciones</td></tr>
     <tr><td rowspan="4"><strong>Salida</strong></td><td><strong>Etiqueta</strong> <em>(Label)</em></td><td>Mostrar texto o resultados</td></tr>
     <tr><td><strong>Notificador</strong> <em>(Notifier)</em></td><td>Avisos emergentes (alertas, mensajes)</td></tr>
     <tr><td><strong>Sonido</strong> <em>(Sound)</em> / <strong>Reproductor</strong> <em>(Player)</em></td><td>Vibración, efectos, música</td></tr>
@@ -82,23 +83,23 @@ tabla). Una interfaz clara se entiende <strong>sin instrucciones</strong>.</p>
 <p>Proyecto <code>s5_saludos</code>: escribes tu nombre, eliges lo formal que quieres ser con
 un deslizador y la app te saluda con un aviso emergente.</p>
 <p><strong>Diseñador:</strong> <code>CampoNombre</code> (CampoDeTexto),
-<code>DeslizadorFormal</code> (Deslizador, <em>ValorMínimo</em> 1 y <em>ValorMáximo</em> 3),
+<code>DeslizadorFormal</code> (Deslizador, <em>ValorMin</em> 1 y <em>ValorMax</em> 3),
 <code>BotonSaluda</code> (Botón, «Salúdame») y <code>Notificador1</code> (no visible).</p>
 <p><strong>Bloques</strong> (fíjate en el condicional, que ya conoces de Python):</p>
 <figure><img src="../content/resources/ai_s5_saluda.png" alt="Bloque de App Inventor: cuando BotonSaluda.Clic, si DeslizadorFormal.PosiciónDelPulsador es menor que 1.5 muestra el aviso «¡Ey!»; si no (else), muestra «Hola, » unido a CampoNombre.Texto" style="max-width:717px;width:100%;height:auto;display:block;margin:0.6em auto;"></figure>
 <p>En App Inventor la rama «si no» aparece con la palabra inglesa <strong>else</strong>: significa lo mismo.</p>
-<div class="bloque bloque-nota">
-  <p class="bloque-titulo">¿Por qué «&lt; 1.5» y no «= 1»?</p>
+<h3>¿Por qué «&lt; 1.5» y no «= 1»?</h3>
   <p>Porque la propiedad <strong>PosiciónDelPulsador</strong> del deslizador
   <strong>no devuelve números enteros</strong>: devuelve decimales (1.37 · 2.04 · 2.88…).
   Si comparas con <code>= 1</code>, casi nunca será cierto y tu app parecerá estropeada. La
   solución es comparar <strong>por tramos</strong>: menos de 1.5 → saludo informal; menos de
   2.5 → saludo normal; si no → saludo formal. Es un fallo clásico: apúntatelo.</p>
   <p>Fíjate en que App Inventor escribe los decimales con <strong>punto</strong> (1.5), no con coma.</p>
-</div>
 <p>Lectura del bloque: al tocar el botón, la app <strong>captura</strong> el nombre y el nivel
 del deslizador, <strong>decide</strong> el saludo con un si/si no, y <strong>responde</strong>
 con el Notificador. Entrada → proceso → salida: el patrón de casi cualquier app.</p>
+<h3>Más de dos ramas: «si no, si»</h3>
+<p>La imagen tiene solo dos ramas, «si» y «else», y tu app necesita más: una por cada saludo y otra para cuando el nombre está vacío. Es lo mismo que el <code>elif</code> de Python, que en App Inventor se llama <strong>«si no, si»</strong>. Para añadir ramas, pulsa el <strong>engranaje azul</strong> del bloque «si»: se abre un recuadro pequeño con piezas; arrastra una pieza «si no, si» dentro del «si» de ese recuadro por cada rama nueva. Cada «si no, si» lleva su propia condición, y App Inventor las mira de arriba abajo: en cuanto una se cumple, hace esa rama y se salta las demás. Por eso importa el orden: piensa qué tiene que comprobar la app antes de saludar.</p>
 
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Tarea S5 · La máquina de saludos</p>

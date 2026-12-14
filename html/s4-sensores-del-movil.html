@@ -63,11 +63,12 @@
 </div>
 
 <h2>¿Qué sensores lleva un móvil?</h2>
+<p>En la tabla tienes los más comunes: en la primera columna, el sensor; en la segunda, qué mide; en la tercera, un evento que puede provocar en una app.</p>
 <table class="tabla-datos">
   <thead><tr><th>Sensor</th><th>Qué mide</th><th>Evento típico en una app</th></tr></thead>
   <tbody>
     <tr><td><strong>Acelerómetro</strong></td><td>Movimiento y aceleración</td><td>Sacudir el móvil; girar la pantalla</td></tr>
-    <tr><td><strong>Localización (GPS)</strong></td><td>Posición geográfica</td><td>Llegar a un lugar; cambiar de ubicación</td></tr>
+    <tr><td><strong>Localización (GPS, posicionamiento por satélite)</strong></td><td>Posición geográfica</td><td>Llegar a un lugar; cambiar de ubicación</td></tr>
     <tr><td><strong>Brújula (magnetómetro)</strong></td><td>Orientación respecto al norte</td><td>Girar hacia una dirección</td></tr>
     <tr><td><strong>Proximidad</strong></td><td>Cercanía de un objeto</td><td>Acercarse el móvil a la oreja (se apaga la pantalla)</td></tr>
     <tr><td><strong>Luz</strong></td><td>Iluminación ambiente</td><td>Bajar el brillo de noche</td></tr>
@@ -75,7 +76,7 @@
   </tbody>
 </table>
 <p>En App Inventor los tienes en la paleta <strong>Sensores</strong>. Son componentes
-<strong>no visibles</strong>: se arrastran a la pantalla, no se ven, pero generan eventos.</p>
+<strong>no visibles</strong>: se arrastran a la pantalla, no se ven, pero generan eventos. Allí cada sensor tiene su nombre de componente: el acelerómetro es <strong>SensorAcelerómetro</strong>; la localización, <strong>SensorDeUbicación</strong>; la brújula, <strong>SensorDeOrientación</strong>, y la proximidad, <strong>SensorProximidad</strong>. En esa paleta está también el <strong>Reloj</strong>, que no mide nada del mundo real: da eventos de tiempo («cada segundo…»).</p>
 
 <h2>App guiada: «El dado mágico»</h2>
 <p>Proyecto <code>s4_dado</code>: agitas el móvil y sale un número del 1 al 6.</p>
@@ -94,6 +95,7 @@
 etiqueta un <strong>número aleatorio entre 1 y 6</strong> (bloque <em>entero aleatorio</em>, en
 <strong>Bloques → Integrados → Matemáticas</strong>). Añade vibración para que «se sienta» la
 tirada.</p>
+<p>El bloque verde <strong>«poner EtiquetaDado.Texto como»</strong> cambia una propiedad mientras la app funciona: aquí, el texto de la etiqueta pasa a ser el número que ha salido. Con un «poner … como» puedes cambiar cualquier propiedad de un componente (su texto, su color, su tamaño…). Los colores están en <strong>Bloques → Integrados → Colores</strong>.</p>
 
 <div class="bloque bloque-nota">
   <p class="bloque-titulo">Dos cosas que vas a notar al probarlo</p>
@@ -103,7 +105,7 @@ tirada.</p>
     programa, es cómo funciona el sensor.</li>
     <li><strong>No se puede probar con el ratón:</strong> el ordenador no tiene acelerómetro.
     Pruébalo instalando el APK (<a href="../html/guia-apkqr.html">guía APK→QR</a>). Si hoy no tenéis
-    móvil disponible, montad además un botón «Tirar» que haga lo mismo que el evento Agitar: así
+    móvil disponible, montad además un botón «Tirar» (un Botón más en el Diseñador, por ejemplo <code>BotonTirar</code>) con su manejador «cuando BotonTirar.Clic» y dentro los mismos bloques que en Agitar: así
     probáis la lógica en el ordenador y el sensor en el móvil.</li>
   </ul>
 </div>
@@ -112,8 +114,8 @@ tirada.</p>
   <p class="bloque-titulo">Tarea S4 · El dado mágico</p>
   <ol>
     <li>Monta el dado (Diseñador + Bloques) con el botón alternativo «Tirar».</li>
-    <li><strong>Mejora obligatoria:</strong> que al tirar cambie también el color de fondo de
-    la pantalla, o que vibre distinto si sale un 6.</li>
+    <li><strong>Mejora obligatoria:</strong> que al tirar cambie también otra propiedad de la app, la que tú
+    elijas: el color de fondo de la pantalla, el color o el tamaño del número…</li>
     <li>Instálala en un móvil si es posible y haz captura/foto funcionando.</li>
     <li><strong>Cierre de sesión:</strong> exporta <code>s4_dado.aia</code> y súbelo con las
     capturas a la tarea <strong>«Tareas guiadas de apps»</strong> de Classroom.</li>
@@ -122,6 +124,7 @@ tirada.</p>
 
 <div class="bloque bloque-dua">
   <p class="bloque-titulo">¿Vas sobrado/a?</p>
+  <p>Haz que vibre distinto si sale un 6: necesitas un bloque «si», de <strong>Bloques → Integrados → Control</strong>, que funciona como el <code>if</code> de Python.</p>
   <p>Convierte el dado en «piedra, papel o tijera» (aleatorio entre 3 textos), o investiga el
   componente <strong>SensorDeUbicación</strong> (<em>LocationSensor</em>): ¿qué evento dispara
   cuando cambia la posición? ¿Qué app conoces que lo use?</p>

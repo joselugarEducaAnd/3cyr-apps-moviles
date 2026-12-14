@@ -61,6 +61,7 @@
 </div>
 
 <h2>Requisitos mínimos (y de ahí para arriba)</h2>
+<p>En la tabla, a la izquierda, lo que vuestra app tiene que tener sí o sí; a la derecha, lo que podéis añadir para ir más allá.</p>
 <table class="tabla-datos">
   <thead><tr><th>Mínimo común (obligatorio)</th><th>Extensiones (suman)</th></tr></thead>
   <tbody>
@@ -69,7 +70,7 @@
         <ul>
           <li><strong>2 pantallas</strong> como mínimo (p. ej. principal + «Acerca de»)</li>
           <li><strong>Programación por eventos</strong>: al menos 1 evento de usuario con su respuesta</li>
-          <li><strong>1 sensor</strong> del dispositivo usado con sentido</li>
+          <li><strong>1 sensor</strong> del dispositivo usado con sentido (el Reloj no cuenta: da eventos de tiempo, que suman como extensión)</li>
           <li>Interfaz ordenada (disposiciones, nombres claros)</li>
         </ul>
       </td>
@@ -77,13 +78,14 @@
         <ul>
           <li>3.ª pantalla o navegación completa</li>
           <li>Varios eventos de tipos distintos (tiempo, sensor…)</li>
-          <li>Guardar datos entre usos (TinyDB)</li>
+          <li>Guardar datos entre usos (componente TinyBD: guarda datos en el móvil aunque se cierre la app)</li>
           <li>Sonido, voz o imágenes propias</li>
         </ul>
       </td>
     </tr>
   </tbody>
 </table>
+<p><strong>Cómo se hace la segunda pantalla.</strong> En el Diseñador, pulsa el botón <strong>+</strong> que hay junto a «Screens» («Añadir ventana…») y ponle un nombre claro, por ejemplo <code>AcercaDe</code>. Para ir a ella se usa el bloque <strong>«abrir otra pantalla»</strong>, con el nombre exacto de la pantalla en un bloque de texto; para volver, el bloque <strong>«cerrar pantalla»</strong>. Los dos están en <strong>Bloques → Integrados → Control</strong>, y lo normal es ponerlos dentro del manejador de un botón: uno en la primera pantalla para ir y otro en la segunda para volver.</p>
 
 <h2>Ideas que funcionan (o inventad la vuestra)</h2>
 <ul>
