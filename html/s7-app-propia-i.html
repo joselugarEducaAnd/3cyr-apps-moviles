@@ -61,7 +61,7 @@
 </div>
 
 <h2>Requisitos mínimos (y de ahí para arriba)</h2>
-<p>En la tabla, a la izquierda, lo que vuestra app tiene que tener sí o sí; a la derecha, lo que podéis añadir para ir más allá.</p>
+<p>En la tabla, a la izquierda, lo que vuestra app tiene que tener sí o sí; a la derecha, lo que podéis añadir para ir más allá. Con el mínimo bien hecho ya podéis llegar a la nota máxima.</p>
 <table class="tabla-datos">
   <thead><tr><th>Mínimo común (obligatorio)</th><th>Extensiones (suman)</th></tr></thead>
   <tbody>
@@ -71,7 +71,7 @@
           <li><strong>2 pantallas</strong> como mínimo (p. ej. principal + «Acerca de»)</li>
           <li><strong>Programación por eventos</strong>: al menos 1 evento de usuario con su respuesta</li>
           <li><strong>1 sensor</strong> del dispositivo usado con sentido (el Reloj no cuenta: da eventos de tiempo, que suman como extensión)</li>
-          <li>Interfaz ordenada (disposiciones, nombres claros)</li>
+          <li>Interfaz ordenada: colocada con disposiciones y que se entienda sin instrucciones</li>
         </ul>
       </td>
       <td>
@@ -87,16 +87,15 @@
 </table>
 <p><strong>Cómo se hace la segunda pantalla.</strong> En el Diseñador, pulsa el botón <strong>+</strong> que hay junto a «Screens» («Añadir ventana…») y ponle un nombre claro, por ejemplo <code>AcercaDe</code>. Para ir a ella se usa el bloque <strong>«abrir otra pantalla»</strong>, con el nombre exacto de la pantalla en un bloque de texto; para volver, el bloque <strong>«cerrar pantalla»</strong>. Los dos están en <strong>Bloques → Integrados → Control</strong>, y lo normal es ponerlos dentro del manejador de un botón: uno en la primera pantalla para ir y otro en la segunda para volver.</p>
 
+<p><strong>Cuándo tiene sentido un sensor.</strong> Cuando aporta algo a quien usa la app. Para saberlo, imaginad la app sin él. En una linterna que se enciende al agitar el móvil, el acelerómetro aporta: la enciendes a oscuras, sin buscar el botón. En una calculadora que además mira dónde estás, la ubicación no aporta nada: está de adorno. Tenéis los sensores y sus eventos en la <a href="../html/chuleta-app-inventor.html">chuleta</a>.</p>
+
 <h2>Ideas que funcionan (o inventad la vuestra)</h2>
+<p>Cada idea es solo una necesidad. Los eventos y el sensor los decidís vosotros.</p>
 <ul>
-  <li><strong>Anti-olvidos:</strong> lista de lo que hay que meter en la mochila según el día,
-  con aviso hablado.</li>
-  <li><strong>Árbitro de casa:</strong> quién friega hoy — decisión aleatoria agitando el
-  móvil (sensor + aleatorio).</li>
-  <li><strong>Entrenador de estiramientos:</strong> temporizador por ejercicio con vibración
-  al cambiar (evento de tiempo).</li>
-  <li><strong>Guía del insti:</strong> pantallas con información útil del centro y brújula
-  para orientarse (sensor de orientación).</li>
+  <li><strong>Anti-olvidos:</strong> lista de lo que hay que meter en la mochila según el día.</li>
+  <li><strong>Árbitro de casa:</strong> quién friega hoy.</li>
+  <li><strong>Entrenador de estiramientos:</strong> qué ejercicio toca y cuándo cambiar al siguiente.</li>
+  <li><strong>Guía del insti:</strong> información útil para quien acaba de llegar al centro.</li>
 </ul>
 
 <div class="bloque bloque-nota">
@@ -106,10 +105,9 @@
   <ol>
     <li><strong>Solo una persona tiene el proyecto abierto a la vez.</strong> Si los dos entráis
     con el mismo código simultáneamente, App Inventor detecta dos sesiones y
-    <strong>puede vaciaros el área de bloques</strong>. Si aparece un cartel avisando de otra
-    sesión abierta, <strong>no continuéis</strong>: cerrad y avisad.</li>
-    <li>La otra persona trabaja sobre una <strong>copia importada</strong> del <code>.aia</code>
-    en su propio código de regreso, y al final se decide cuál es la versión buena.</li>
+    <strong>puede vaciaros el área de bloques</strong>. Si sale el aviso <strong>«La sesión ha caducado»</strong>, pulsad <strong>«Cerrar Esta Sesión»</strong> y avisadme.</li>
+    <li>Trabajad los dos en <strong>el mismo ordenador</strong> y turnaos el teclado: así solo hay una versión.</li>
+    <li>Al acabar, quien tiene el código exporta <code>app_propia.aia</code>, lo sube a su Drive de educaand y lo comparte con su pareja.</li>
     <li><strong>Compilad siempre desde el mismo código de regreso</strong>, o el móvil se negará
     a actualizar la app («Aplicación no instalada»).</li>
   </ol>
@@ -118,17 +116,18 @@
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Tarea S7 (parte 1) · El plan de la app</p>
   <p>En la <strong>ficha de plan</strong> de Classroom (una por pareja, con los dos nombres
-  dentro del documento, no en el nombre del archivo):</p>
+  dentro del documento, no en el nombre del archivo). Una persona abre la ficha, hace su copia con <strong>Archivo → Hacer una copia</strong>, la comparte con la otra como <strong>Editor</strong> (botón <strong>Compartir</strong>) y las dos añadís esa misma copia a vuestra tarea.</p>
   <ol>
     <li><strong>La necesidad:</strong> ¿qué problema cotidiano resuelve? ¿para quién?</li>
-    <li><strong>Boceto de cada pantalla</strong> (a mano vale: foto del papel) con sus
-    componentes señalados.</li>
+    <li><strong>Boceto de cada pantalla</strong> con sus
+    componentes señalados. Dibujadlo en la propia ficha, con <strong>Insertar → Dibujo → Nuevo</strong>: no hace falta foto.</li>
     <li><strong>Tabla de eventos:</strong> CUANDO <em>evento</em> → <em>respuesta</em>
     (mínimo 3, uno de sensor).</li>
+    <li><strong>El sensor:</strong> cuál usáis y qué aporta a vuestra app (apartado 4).</li>
     <li><strong>Reparto:</strong> quién monta qué (los dos programáis) y de quién es el código
     de regreso del proyecto.</li>
   </ol>
-  <p><strong>Enseñad el plan antes de programar</strong> — os ahorrará la mitad de los
+  <p><strong>Enseñadme el plan antes de programar</strong> — os ahorrará la mitad de los
   problemas.</p>
 </div>
 
@@ -139,19 +138,19 @@
     <li>Montad primero las pantallas (Diseñador) y después los eventos principales (Bloques),
     siguiendo el plan.</li>
     <li><strong>Cierre de sesión:</strong> exportad <code>app_propia.aia</code> y subidlo
-    <strong>los dos</strong> a la tarea <strong>«App propia + demo»</strong> de Classroom, junto con la ficha de plan.</li>
+    <strong>los dos</strong> a la tarea <strong>«App propia + demo»</strong> de Classroom, junto con la ficha de plan. No pulséis <strong>Entregar</strong> hasta la S8.</li>
   </ol>
 </div>
 
 <div class="bloque bloque-nota">
   <p class="bloque-titulo">Cómo probar sin perder la sesión entera compilando</p>
-  <p>Sin el móvil enchufado al programa, cada prueba real cuesta: compilar (1-2 min), escanear
+  <p>Cada prueba en el móvil cuesta: compilar, escanear
   el QR e instalar. Así que trabajad <strong>por tandas</strong>:</p>
   <ul>
-    <li><strong>Cada pocos bloques:</strong> revisadlos en pantalla y leedlos en voz alta
-    («cuando… entonces…»). La mitad de los fallos se cazan así, sin ejecutar nada.</li>
-    <li><strong>A mitad de sesión y al final:</strong> compilad y probad de verdad en el móvil.
-    Dos compilaciones bien aprovechadas rinden más que diez a medias.</li>
+    <li><strong>Cada pocos bloques:</strong> leedlos en voz alta
+    («cuando… entonces…») y probadlos en <strong>Conectar → «Test in Web»</strong>.</li>
+    <li><strong>La segunda pantalla:</strong> Test in Web solo enseña la pantalla que tengáis abierta en el Diseñador. Para ver la otra, abridla allí y volved a pulsarlo. El paso de una a otra solo se prueba en un móvil.</li>
+    <li><strong>Al final de la sesión:</strong> una compilación y prueba de verdad en el móvil.</li>
     <li><strong>Truco:</strong> añadid un botón que haga lo mismo que el sensor, para poder
     probar la lógica en el ordenador mientras tanto.</li>
   </ul>

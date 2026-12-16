@@ -80,11 +80,12 @@
 
 <h2>App guiada: «El dado mágico»</h2>
 <p>Proyecto <code>s4_dado</code>: agitas el móvil y sale un número del 1 al 6.</p>
-<p><strong>Diseñador</strong> — necesitas tres componentes:</p>
+<p><strong>Diseñador</strong> — necesitas cuatro componentes:</p>
 <table class="tabla-datos">
   <thead><tr><th>Componente (paleta)</th><th>Nombre</th><th>Propiedades</th></tr></thead>
   <tbody>
-    <tr><td><strong>Etiqueta</strong> <em>(Label)</em> — Interfaz de usuario</td><td><code>EtiquetaDado</code></td><td><em>Texto</em>: «Agita»; <em>TamañoDeLetra</em>: 80; centrada</td></tr>
+    <tr><td><strong>Etiqueta</strong> <em>(Label)</em> — Interfaz de usuario</td><td><code>EtiquetaDado</code></td><td><em>Texto</em>: «Agita»; <em>Tamaño de letra</em>: 80. Para centrarla, selecciona Screen1 y pon <em>DispHorizontal</em> en «Centro»</td></tr>
+    <tr><td><strong>Botón</strong> <em>(Button)</em> — Interfaz de usuario</td><td><code>BotonTirar</code></td><td><em>Texto</em>: «Tirar» (para probar el dado en el ordenador)</td></tr>
     <tr><td><strong>SensorAcelerómetro</strong> <em>(AccelerometerSensor)</em> — Sensores</td><td><code>SensorAcelerómetro1</code></td><td>Ninguna (no visible)</td></tr>
     <tr><td><strong>Sonido</strong> <em>(Sound)</em> — Medios</td><td><code>Sonido1</code></td><td>Ninguna (no visible; lo usamos para vibrar)</td></tr>
   </tbody>
@@ -98,27 +99,26 @@ tirada.</p>
 <p>El bloque verde <strong>«poner EtiquetaDado.Texto como»</strong> cambia una propiedad mientras la app funciona: aquí, el texto de la etiqueta pasa a ser el número que ha salido. Con un «poner … como» puedes cambiar cualquier propiedad de un componente (su texto, su color, su tamaño…). Los colores están en <strong>Bloques → Integrados → Colores</strong>.</p>
 
 <div class="bloque bloque-nota">
-  <p class="bloque-titulo">Dos cosas que vas a notar al probarlo</p>
+  <p class="bloque-titulo">Lo que vas a notar al probarlo</p>
   <ul>
     <li><strong>El evento Agitar se dispara varias veces seguidas</strong> mientras agitas:
     es normal que el número cambie a toda velocidad y se pare en uno. No es un error del
     programa, es cómo funciona el sensor.</li>
-    <li><strong>No se puede probar con el ratón:</strong> el ordenador no tiene acelerómetro.
-    Pruébalo instalando el APK (<a href="../html/guia-apkqr.html">guía APK→QR</a>). Si hoy no tenéis
-    móvil disponible, montad además un botón «Tirar» (un Botón más en el Diseñador, por ejemplo <code>BotonTirar</code>) con su manejador «cuando BotonTirar.Clic» y dentro los mismos bloques que en Agitar: así
-    probáis la lógica en el ordenador y el sensor en el móvil.</li>
+    <li><strong>El ordenador no tiene acelerómetro.</strong> Por eso montas también el manejador «cuando BotonTirar.Clic», con los mismos bloques dentro que en Agitar (clic derecho sobre un bloque → <strong>Duplicar</strong>). En <strong>Conectar → «Test in Web»</strong> pruebas el dado con ese botón. Y si mueves deprisa esa ventana por la pantalla, también salta Agitar.</li>
+    <li><strong>La vibración</strong> solo la notas en un móvil (<a href="../html/guia-apkqr.html">guía APK→QR</a>).</li>
   </ul>
 </div>
 
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Tarea S4 · El dado mágico</p>
   <ol>
-    <li>Monta el dado (Diseñador + Bloques) con el botón alternativo «Tirar».</li>
+    <li>Monta el dado (Diseñador + Bloques) con los dos manejadores: el de Agitar y el de «Tirar».</li>
     <li><strong>Mejora obligatoria:</strong> que al tirar cambie también otra propiedad de la app, la que tú
-    elijas: el color de fondo de la pantalla, el color o el tamaño del número…</li>
-    <li>Instálala en un móvil si es posible y haz captura/foto funcionando.</li>
+    elijas: el color de fondo de la pantalla, el color o el tamaño del número… Ponla en los dos manejadores.</li>
+    <li>Comprueba la mejora en Test in Web: al pulsar «Tirar», además del número, se tiene que ver otro cambio. Apunta cuál es en tu ficha de respuestas, debajo de lo de la S3: «S4, mejora: …».</li>
+    <li>Haz dos capturas en el ordenador (tecla <strong>Impr Pant</strong>): una de los bloques y otra de Test in Web después de tirar. Si hoy puedes usar un móvil, instálala y prueba el sensor; no hace falta foto.</li>
     <li><strong>Cierre de sesión:</strong> exporta <code>s4_dado.aia</code> y súbelo con las
-    capturas a la tarea <strong>«Tareas guiadas de apps»</strong> de Classroom.</li>
+    capturas a la tarea <strong>«Tareas guiadas de apps»</strong> de Classroom, sin pulsar <strong>Entregar</strong>.</li>
   </ol>
 </div>
 

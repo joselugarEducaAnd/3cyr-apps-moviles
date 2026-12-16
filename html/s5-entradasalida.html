@@ -83,7 +83,7 @@ tabla). Una interfaz clara se entiende <strong>sin instrucciones</strong>.</p>
 <p>Proyecto <code>s5_saludos</code>: escribes tu nombre, eliges lo formal que quieres ser con
 un deslizador y la app te saluda con un aviso emergente.</p>
 <p><strong>Diseñador:</strong> <code>CampoNombre</code> (CampoDeTexto),
-<code>DeslizadorFormal</code> (Deslizador, <em>ValorMin</em> 1 y <em>ValorMax</em> 3),
+<code>DeslizadorFormal</code> (Deslizador, <em>ValorMin</em> 1, <em>ValorMax</em> 3 y <em>PosiciónDelPulsador</em> 2, porque la de serie, 30, se sale de tu rango),
 <code>BotonSaluda</code> (Botón, «Salúdame») y <code>Notificador1</code> (no visible).</p>
 <p><strong>Bloques</strong> (fíjate en el condicional, que ya conoces de Python):</p>
 <figure><img src="../content/resources/ai_s5_saluda.png" alt="Bloque de App Inventor: cuando BotonSaluda.Clic, si DeslizadorFormal.PosiciónDelPulsador es menor que 1.5 muestra el aviso «¡Ey!»; si no (else), muestra «Hola, » unido a CampoNombre.Texto" style="max-width:717px;width:100%;height:auto;display:block;margin:0.6em auto;"></figure>
@@ -109,9 +109,10 @@ con el Notificador. Entrada → proceso → salida: el patrón de casi cualquier
     <li><strong>Control de errores:</strong> si el campo del nombre está vacío, el Notificador
     debe pedirlo en vez de saludar (condición: <em>CampoNombre.Texto</em> vacío, con el bloque
     <em>«está vacío»</em> de <strong>Bloques → Integrados → Texto</strong>).</li>
-    <li>Mejora libre: que además lo diga con TextoAVoz, o un botón «Borrar» que limpie el campo.</li>
+    <li><strong>Compruébala</strong> en <strong>Conectar → «Test in Web»</strong> con cuatro pruebas: sin nombre, y con nombre y el deslizador a la izquierda, en el centro y a la derecha. Si está bien, salen cuatro mensajes distintos.</li>
+    <li><strong>Mejora libre:</strong> una, la que tú elijas, que se note al usar la app y que los pasos no pidan. Por ejemplo, que además lo diga con TextoAVoz, o un botón «Borrar» que limpie el campo. Apúntala en tu ficha de respuestas, debajo de lo de la S4: «S5, mejora: …».</li>
     <li><strong>Cierre de sesión:</strong> exporta <code>s5_saludos.aia</code> y súbelo con
-    una captura de los bloques a la tarea <strong>«Tareas guiadas de apps»</strong> de Classroom.</li>
+    la imagen de los bloques (clic derecho sobre «cuando» → <strong>«Descargar Bloques como PNG»</strong>) a la tarea <strong>«Tareas guiadas de apps»</strong> de Classroom, sin pulsar <strong>Entregar</strong>.</li>
   </ol>
 </div>
 
