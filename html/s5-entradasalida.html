@@ -87,7 +87,7 @@ un deslizador y la app te saluda con un aviso emergente.</p>
 <code>BotonSaluda</code> (Botón, «Salúdame») y <code>Notificador1</code> (no visible).</p>
 <p><strong>Bloques</strong> (fíjate en el condicional, que ya conoces de Python):</p>
 <figure><img src="../content/resources/ai_s5_saluda.png" alt="Bloque de App Inventor: cuando BotonSaluda.Clic, si DeslizadorFormal.PosiciónDelPulsador es menor que 1.5 muestra el aviso «¡Ey!»; si no (else), muestra «Hola, » unido a CampoNombre.Texto" style="max-width:717px;width:100%;height:auto;display:block;margin:0.6em auto;"></figure>
-<p>En App Inventor la rama «si no» aparece con la palabra inglesa <strong>else</strong>: significa lo mismo.</p>
+<p>En App Inventor la rama «si no» aparece con la palabra inglesa <strong>else</strong>: significa lo mismo. El bloque <strong>«unir»</strong>, de <strong>Bloques → Integrados → Texto</strong>, pega varios textos en uno: aquí, «Hola, » y el nombre.</p>
 <h3>¿Por qué «&lt; 1.5» y no «= 1»?</h3>
   <p>Porque la propiedad <strong>PosiciónDelPulsador</strong> del deslizador
   <strong>no devuelve números enteros</strong>: devuelve decimales (1.37 · 2.04 · 2.88…).
@@ -118,7 +118,7 @@ con el Notificador. Entrada → proceso → salida: el patrón de casi cualquier
 
 <div class="bloque bloque-dua">
   <p class="bloque-titulo">¿Vas sobrado/a?</p>
-  <p>Mete todo lo que tienes en una <strong>DisposiciónVertical</strong> (paleta Disposición) y añade otra, oculta, con un texto «Acerca de» y un botón «Volver». Haz que un botón «Acerca de» oculte la primera y muestre la segunda, y que «Volver» lo deshaga. Pista: la propiedad <em>Visible</em> de cada disposición. Te será útil para la app propia.</p>
+  <p>Ponle a tu app una segunda pantalla que explique para qué sirve. Mete todo lo que tienes en una <strong>DisposiciónVertical</strong> (paleta Disposición) y añade dentro un botón «Acerca de». Debajo, pon otra DisposiciónVertical con la explicación y un botón «Volver», y quítale en el Diseñador la marca de <em>Visible</em>. Al tocar «Acerca de», la primera se oculta y la segunda se ve; «Volver» lo deshace. Pista: los bloques «poner … .Visible como». Te será útil para la app propia.</p>
 </div>
 </div>
 </div>

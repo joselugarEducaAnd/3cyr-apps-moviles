@@ -88,16 +88,14 @@ termostato: ¿qué muestra primero? ¿qué puedes tocar? ¿cuándo te avisa sola
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Tarea S6 · Diseña un panel IoT (maqueta)</p>
   <p>En pareja, proyecto <code>s6_panel</code>: construiréis en el Diseñador la
-  <strong>maqueta</strong> (solo interfaz, sin conexión real) del panel de una app IoT a
+  <strong>maqueta</strong> (la pantalla y sus botones, sin conexión real) del panel de una app IoT a
   elegir: invernadero del insti, habitación domótica, mascota con collar inteligente… Trabajad en un solo ordenador, con el código de regreso de uno de los dos, y turnaos el teclado. Apuntad ese código en las dos fichas.</p>
   <ol>
     <li>Decidid: ¿qué 2 datos muestra el panel? ¿qué 2 órdenes permite enviar? Un dato es algo que mide un aparato; una orden, algo que le mandáis hacer. En el esquema de la casa, 21,5 °C es un dato y encender la estufa, una orden.</li>
-    <li>Montad la pantalla: etiquetas para los datos (con valores inventados), botones o
-    deslizadores para las órdenes. Colocadlo con la paleta <strong>Disposición</strong>: los datos en una zona, cada uno con su nombre y su unidad, y las órdenes en otra, con botones que digan qué hacen.</li>
-    <li>Programad un toque de vida: al pulsar cada botón de orden, un Notificador confirma
-    («Orden enviada al invernadero») y cambia la etiqueta correspondiente.</li>
+    <li>Montad la pantalla: una etiqueta para cada dato (con un valor inventado), un botón para cada orden y, junto a cada botón, otra etiqueta con su estado (por ejemplo, «Luz: apagada»). Colocadlo con la paleta <strong>Disposición</strong>: los datos en una zona, cada uno con su nombre y su unidad, y las órdenes en otra, con botones que digan qué hacen.</li>
+    <li>Programad los botones. El manejador de cada orden hace dos cosas: saca un aviso con el <strong>Notificador</strong> («Orden enviada») y cambia su etiqueta de estado («Luz: encendida»).</li>
     <li>En la <strong>ficha de respuestas</strong> (individual): dibuja el camino de un dato
-    desde el sensor hasta vuestro panel, y el de una orden de vuelta, y di qué hace cada pieza del camino. Dibújalo en la propia ficha, con <strong>Insertar → Dibujo → Nuevo</strong>, o escríbelo paso a paso.</li>
+    desde el sensor hasta vuestro panel, y el de una orden de vuelta. Di también <strong>qué hace cada pieza en vuestro sistema</strong>: qué mide el sensor, qué hace la nube, qué se ve en el panel y qué hace el aparato con la orden. Dibújalo en la propia ficha, con <strong>Insertar → Dibujo → Nuevo</strong>, o escríbelo paso a paso.</li>
     <li><strong>Cierre de sesión:</strong> exportad <code>s6_panel.aia</code>. Quien lo exporta lo sube a su Drive de educaand, lo comparte con su pareja y <strong>cada uno</strong> lo
     añade a su tarea <strong>«Tareas guiadas de apps»</strong> de Classroom.</li>
     <li><strong>Entrega:</strong> comprueba con la <a href="../html/chuleta-app-inventor.html">chuleta</a> que en tu tarea están los archivos de las seis sesiones y pulsa <strong>Entregar</strong>.</li>
@@ -107,9 +105,9 @@ termostato: ¿qué muestra primero? ¿qué puedes tocar? ¿cuándo te avisa sola
 <div class="bloque bloque-nota">
   <p class="bloque-titulo">Cuestionario de la unidad</p>
   <p>Al final de esta sesión harás el <strong>cuestionario de programación orientada a
-  eventos</strong>: eventos, modelo evento→respuesta, IDE, componentes y propiedades, APK y QR, sensores, entrada/salida y apps IoT. Está en su
+  eventos</strong>: eventos, modelo evento→respuesta, IDE, componentes y propiedades, Test in Web, APK, sensores, entrada/salida y apps IoT. Está en su
   propia tarea <strong>«Cuestionario: programación por eventos»</strong> de Classroom, se responde
-  <strong>una sola vez</strong>, es individual y sin apuntes. Son 20 preguntas tipo test: cada acierto suma 1, cada fallo resta 1/3 y en blanco vale 0, así que, si no lo sabes, mejor déjala en blanco. Repasa antes la
+  <strong>una sola vez</strong>, es individual y sin apuntes, con el libro y las demás pestañas cerradas. Son 20 preguntas tipo test: cada acierto suma 1, cada fallo resta 1/3 y en blanco vale 0, así que, si no lo sabes, mejor déjala en blanco. Repasa antes la
   <a href="../html/chuleta-app-inventor.html">chuleta</a>.</p>
 </div>
 
@@ -125,10 +123,10 @@ termostato: ¿qué muestra primero? ¿qué puedes tocar? ¿cuándo te avisa sola
   <p><strong>Es opcional y no hace falta para aprobar.</strong> Solo se puede hacer con un Android que deje instalar apps de fuera de Play Store, porque Test in Web no tiene Bluetooth. Si la haces bien, puede ayudarte a subir la nota de alguna tarea que te haya salido floja. Se hace en pareja o solo, cuando hayas terminado lo obligatorio del día, hasta el día de las demos de la app propia, y solo los días que yo avise de que se puede usar el móvil. Pídeme una micro:bit: te la doy ya programada.</p>
   <ol>
     <li><strong>Las extensiones.</strong> Abre un proyecto nuevo, <code>s6_microbit</code>. En la paleta, abre <strong>Extensión → Importar extensión</strong>, elige <strong>URL</strong> e importa estas dos, una detrás de otra:<br><code>https://iot.appinventor.mit.edu/assets/resources/edu.mit.appinventor.ble-20240822.aix</code><br><code>https://iot.appinventor.mit.edu/assets/resources/com.bbc.microbit.profile.aix</code></li>
-    <li><strong>Los componentes.</strong> Arrastra a la pantalla <code>BluetoothLE1</code>, <code>Microbit_Uart1</code> y <code>Microbit_Temperature1</code>: son no visibles. En los dos de la micro:bit, pon la propiedad <em>BluetoothDevice</em> en BluetoothLE1. Añade un <strong>SelectorDeLista</strong> <em>(ListPicker)</em> con el texto «Buscar micro:bit», una etiqueta para el estado, otra para la temperatura y tres botones de orden: Corazón, Sonrisa y Borrar.</li>
+    <li><strong>Los componentes.</strong> Arrastra a la pantalla <code>BluetoothLE1</code>, <code>Microbit_Uart_Simple1</code> y <code>Microbit_Temperature1</code>: son no visibles. En los dos de la micro:bit, pon la propiedad <em>BluetoothDevice</em> en BluetoothLE1. Añade un <strong>SelectorDeLista</strong> <em>(ListPicker)</em> con el texto «Buscar micro:bit», una etiqueta para el estado, otra para la temperatura y tres botones de orden: Corazón, Sonrisa y Borrar.</li>
     <li><strong>Buscar y conectar.</strong> Al abrir la app, <em>llamar BluetoothLE1.StartScanning</em>. En el selector: en <em>AntesDeSelección</em> (<em>BeforePicking</em>), poner sus <em>ElementosDesdeCadena</em> como <em>BluetoothLE1.DeviceList</em>; en <em>DespuésDeSelección</em> (<em>AfterPicking</em>), <em>llamar BluetoothLE1.StopScanning</em> y <em>llamar BluetoothLE1.Connect</em> con el <em>ÍndiceDeSelección</em> del selector. Elige la micro:bit cuyo nombre te diga yo.</li>
     <li><strong>Dato de ida.</strong> En <em>cuando BluetoothLE1.Connected</em>: la etiqueta de estado dice «Conectada» y <em>llamar Microbit_Temperature1.RequestTemperatureUpdates</em>. En <em>cuando Microbit_Temperature1.TemperatureReceived</em>, la etiqueta de la temperatura muestra el valor con «°C».</li>
-    <li><strong>Órdenes de vuelta.</strong> Cada botón <em>llama Microbit_Uart1.SendMessage</em> con un texto: <code>C#</code> para el corazón, <code>S#</code> para la sonrisa y <code>B#</code> para borrar. La almohadilla marca dónde acaba la orden.</li>
+    <li><strong>Órdenes de vuelta.</strong> Cada botón <em>llama Microbit_Uart_Simple1.SendMessage</em> con un texto: <code>C#</code> para el corazón, <code>S#</code> para la sonrisa y <code>B#</code> para borrar. La almohadilla marca dónde acaba la orden.</li>
     <li><strong>Lo vuestro.</strong> Añadid <strong>una orden más</strong>: la micro:bit escribe en su pantalla cualquier texto acabado en <code>#</code> que no sea C, S o B. Decidid qué texto manda y para qué sirve en vuestro panel. Y añadid <strong>un aviso</strong>: si la temperatura pasa de un valor que elijáis, sale un Notificador.</li>
     <li><strong>Instalar y probar.</strong> Instala la app con la <a href="../html/guia-apkqr.html">guía APK→QR</a>. Si al abrirla pide permiso de «Dispositivos cercanos» o de ubicación, acéptalo: sin él no encuentra la micro:bit. Al conectar, la micro:bit muestra ✓.</li>
     <li><strong>Enséñamela y súbela.</strong> Enséñame la app funcionando en el móvil. Después, sube <code>s6_microbit.aia</code> y una imagen de los bloques a la tarea <strong>«Práctica opcional: micro:bit por Bluetooth»</strong> de Classroom. En el comentario privado de la tarea, escribe qué orden añadisteis, para qué, qué valor elegisteis para el aviso y por qué.</li>
