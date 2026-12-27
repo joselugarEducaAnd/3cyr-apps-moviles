@@ -87,7 +87,7 @@ un deslizador y la app te saluda con un aviso emergente.</p>
 <code>BotonSaluda</code> (Botón, «Salúdame») y <code>Notificador1</code> (no visible).</p>
 <p><strong>Bloques</strong> (fíjate en el condicional, que ya conoces de Python):</p>
 <figure><img src="../content/resources/ai_s5_saluda.png" alt="Bloque de App Inventor: cuando BotonSaluda.Clic, si DeslizadorFormal.PosiciónDelPulsador es menor que 1.5 muestra el aviso «¡Ey!»; si no (else), muestra «Hola, » unido a CampoNombre.Texto" style="max-width:717px;width:100%;height:auto;display:block;margin:0.6em auto;"></figure>
-<p>En App Inventor la rama «si no» aparece con la palabra inglesa <strong>else</strong>: significa lo mismo. El bloque <strong>«unir»</strong>, de <strong>Bloques → Integrados → Texto</strong>, pega varios textos en uno: aquí, «Hola, » y el nombre.</p>
+<p>En App Inventor la rama «si no» aparece con la palabra inglesa <strong>else</strong>: significa lo mismo. El bloque <strong>«si»</strong> está en <strong>Bloques → Integrados → Control</strong>. La comparación está en <strong>Matemáticas</strong>: arrastra el bloque «=» y, en su flechita, elige «&lt;». El bloque <strong>«unir»</strong>, de <strong>Bloques → Integrados → Texto</strong>, pega varios textos en uno: aquí, «Hola, » y el nombre.</p>
 <h3>¿Por qué «&lt; 1.5» y no «= 1»?</h3>
   <p>Porque la propiedad <strong>PosiciónDelPulsador</strong> del deslizador
   <strong>no devuelve números enteros</strong>: devuelve decimales (1.37 · 2.04 · 2.88…).
@@ -103,6 +103,7 @@ con el Notificador. Entrada → proceso → salida: el patrón de casi cualquier
 
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Tarea S5 · La máquina de saludos</p>
+  <p>Individual:</p>
   <ol>
     <li>Monta la app con los 3 niveles de saludo por tramos (por ejemplo: «¡Ey!»,
     «Hola, [nombre]», «Estimado/a [nombre]:»).</li>
